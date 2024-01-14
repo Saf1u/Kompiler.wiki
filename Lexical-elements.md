@@ -22,5 +22,5 @@
 ||return| | | | | | |
 
 ## Comments
-• Block comments start with /* and end with */ and may span over multiple lines.
-• Inline comments start with // and end with the end of the line they appear in.
+- Block comments start with /* and end with */ and may span over multiple lines.
+-  Inline comments start with // and end with the end of the line they appear in.
